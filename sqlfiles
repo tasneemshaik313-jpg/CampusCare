@@ -1,0 +1,111 @@
+-- ==========================================
+-- CampusCare Database
+-- ==========================================
+
+CREATE DATABASE IF NOT EXISTS campuscare;
+USE campuscare;
+
+-- ==========================================
+-- Admin Table
+-- ==========================================
+
+CREATE TABLE admin (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100) NOT NULL,
+    password VARCHAR(100) NOT NULL
+);
+
+INSERT INTO admin (username, password)
+VALUES ('admin', 'admin123');
+
+-- ==========================================
+-- Students Table
+-- ==========================================
+
+CREATE TABLE students (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    roll_no VARCHAR(50) UNIQUE NOT NULL,
+    year VARCHAR(50) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL
+);
+
+-- ==========================================
+-- Complaints Table
+-- ==========================================
+
+CREATE TABLE complaints (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    complaint_id VARCHAR(50) NOT NULL,
+    student_id INT NOT NULL,
+    title VARCHAR(255) NOT NULL,
+    category VARCHAR(100) NOT NULL,
+    description TEXT NOT NULL,
+    image VARCHAR(255),
+    status VARCHAR(50) DEFAULT 'Pending',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+
+    FOREIGN KEY (student_id)
+    REFERENCES students(id)
+    ON DELETE CASCADE
+);
+
+-- ==========================================
+-- Feedback Table
+-- ==========================================
+
+CREATE TABLE feedback (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    complaint_id VARCHAR(50) NOT NULL,
+    rating INT NOT NULL,
+    feedback TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- ==========================================
+-- Sample Data (Optional)
+-- ==========================================
+
+INSERT INTO students
+(name, roll_no, year, email, password)
+VALUES
+(
+'Demo Student',
+'BCA001',
+'3rd Year',
+'demo@student.com',
+'$2y$10$abcdefghijklmnopqrstuv'
+);
+
+INSERT INTO complaints
+(
+complaint_id,
+student_id,
+title,
+category,
+description,
+status
+)
+VALUES
+(
+'CMP001',
+1,
+'WiFi Issue',
+'Network',
+'Internet connection is not working properly.',
+'Pending'
+);
+
+INSERT INTO feedback
+(
+complaint_id,
+rating,
+feedback
+)
+VALUES
+(
+'CMP001',
+5,
+'Issue resolved quickly.'
+);

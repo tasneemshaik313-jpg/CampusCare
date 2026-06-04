@@ -1,0 +1,319 @@
+
+body{
+    background:
+    linear-gradient(
+    rgba(248, 143, 220, 0.8),
+    rgba(255,255,255,0.80)
+    ),
+    url('../images/dashboard-bg.jpg');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+/* Navbar */
+
+.navbar{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a) ;
+    padding:15px 25px;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:700;
+    color:white ;
+}
+
+.btn-danger{
+    border-radius:10px;
+}
+
+/* Dashboard Cards */
+
+.dashboard-card{
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    color:white;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-5px);
+}
+
+.dashboard-card h3{
+    font-size:38px;
+    font-weight:700;
+}
+
+.dashboard-card i{
+    color:white;
+    margin-bottom:10px;
+}
+
+/* Card Colors */
+
+.bg-blue{
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+}
+
+.bg-orange{
+    background:linear-gradient(135deg,#f59e0b,#fbbf24);
+}
+
+.bg-red{
+    background:linear-gradient(135deg,#ef4444,#f87171);
+}
+
+.bg-green{
+    background:linear-gradient(135deg,#10b981,#34d399);
+}
+
+/* White Cards */
+
+.card{
+    border:none;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+
+
+/* Welcome Card */
+
+.welcome-card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.welcome-card h4{
+    color:#1e293b;
+    font-weight:700;
+}
+
+.welcome-card p{
+    color:#475569;
+    font-size:16px;
+
+
+}.welcome-banner{
+    color:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+}
+
+.welcome-banner h2{
+    margin:0;
+    font-weight:700;
+}
+
+.welcome-banner p{
+    margin-top:8px;
+    margin-bottom:0;
+    opacity:0.95;
+}
+
+
+.card{
+    background:rgba(255,255,255,0.96);
+    backdrop-filter:blur(6px);
+    border:none;
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+.btn-primary{
+
+    width:220px;
+    height:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:18px;
+    font-weight:700;
+
+    color:white;
+
+    background:linear-gradient(
+    135deg,
+    #ff4da6,
+    #ff80bf
+    );
+}
+
+.btn-primary:hover{
+    background:linear-gradient(
+    135deg,
+    #ff3399,
+    #ff3399
+    );
+}
+.btn-secondary{
+
+    width:150px;
+    height:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:18px;
+    font-weight:700;
+
+    color:white;
+
+    background:#ff3399
+}
+
+.btn-secondary:hover{
+    background:#ff3399
+}
+.card h1,
+.form-label,
+.card p,
+.alert,
+.text-muted{
+
+    color:#800000 ;
+}
+
+.form-label{
+    color:#4a0404;
+    font-weight:700;
+    font-size:18px;
+}
+
+.form-control,
+.form-select,
+textarea{
+
+    background:#f8fafc;  
+
+    color:#555555 ;    
+
+    border:2px solid #d1d5db;
+
+    font-size:16px;
+}
+
+/* Placeholder Text */
+
+.form-control::placeholder,
+textarea::placeholder{
+
+    color:#9ca3af ;
+}
+
+
+
+.form-select{
+    color:#6b7280 ;
+}
+.table th{
+    background:#ec4899 ;
+    color:white;
+    border:none;
+}
+.btn-info{
+    background:#ec4899;
+    border:none;
+    color:white;
+    border-radius:10px;
+}
+
+.btn-info:hover{
+    background:#db2777;
+}
+.table tbody tr:hover{
+    background:#fdf2f8;
+    transition:0.3s;
+}
+.navbar-brand{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+}
+
+.back-btn{
+    display:inline-block;
+    background:#ec4899;
+    color:white;
+    text-decoration:none;
+
+    padding:8px 16px;
+
+    border-radius:8px;
+
+    font-size:14px;
+    font-weight:600;
+}
+
+.back-btn:hover{
+    background:#db2777;
+    color:white;
+}
+
+.welcome-banner{
+    color:white;
+    padding:25px;
+    border-radius:20px;
+}
+.dashboard-card{
+    border-radius:25px;
+    padding:25px;
+    text-align:center;
+    color:white;
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+
+    transition:.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-8px) scale(1.02);
+}
+.admin-btn{
+    width:240px ;
+    height:60px ;
+
+    display:flex;
+    align-items:center ;
+    justify-content:center ;
+
+    border-radius:15px ;
+
+    font-size:18px ;
+    font-weight:600 ;
+
+    text-decoration:none ;
+    color:white ;
+
+    margin:10px;
+}
+
+.complaints-btn{
+    background:#3b82f6;
+}
+
+.students-btn{
+    background:#22c55e;
+}
+
+.reports-btn{
+    background:#c2185b;
+}
+
+.admin-btn:hover{
+    color:white ;
+    transform:translateY(-3px);
+}
